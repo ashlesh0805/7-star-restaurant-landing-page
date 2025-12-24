@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us — 7 Star Restaurant</title>
+  
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#FF8c42">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header glass">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+          <img src="logo.png" alt="7 Star" class="logo">
+          <div class="brand-text">
+            <h1>7 Star</h1>
+          </div>
+        </a>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="reservation.html" class="nav-link">Reservations</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 120px;">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Get in <span class="text-gradient">Touch</span></h2>
+          <p>We'd love to hear from you. Visit us or send a message.</p>
+        </div>
+
+        <div class="glass reveal" style="padding: 40px; border-radius: 24px;">
+           <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+             
+             <!-- Info -->
+             <div>
+               <h3 style="margin-bottom: 20px;">Contact Info</h3>
+               <p class="text-muted" style="margin-bottom: 10px;"><strong>Address:</strong><br>12-3-456, Main Road, LB Nagar, Hyderabad, 500074</p>
+               <p class="text-muted" style="margin-bottom: 10px;"><strong>Phone:</strong><br>+91 98765 43210</p>
+               <p class="text-muted" style="margin-bottom: 10px;"><strong>Email:</strong><br>hello@7star.com</p>
+               <p class="text-muted"><strong>Hours:</strong><br>Daily 10:00 AM — 11:00 PM</p>
+             </div>
+
+             <!-- Map placeholder -->
+             <div>
+               <div style="width: 100%; height: 300px; background: #eee; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: #aaa;">
+                 Map View Placeholder
+               </div>
+             </div>
+
+           </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="brand">
+        <span style="font-weight: 700; font-size: 1.2rem; color: var(--secondary);">7 Star</span>
+      </div>
+      <div class="copyright text-muted">
+        &copy; 2024 7 Star Restaurant. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

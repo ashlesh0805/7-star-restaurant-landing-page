@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reserve a Table — 7 Star Restaurant</title>
+  
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#FF8c42">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header glass">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" style="display:flex; align-items:center; gap:12px;">
+          <img src="logo.png" alt="7 Star" class="logo">
+          <div class="brand-text">
+            <h1>7 Star</h1>
+          </div>
+        </a>
+      </div>
+
+      <nav class="nav">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="menu.html" class="nav-link">Menu</a></li>
+          <li><a href="reservation.html" class="nav-link active">Reservations</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobileToggle" class="mobile-toggle" aria-label="Menu">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" style="padding-top: 120px;">
+      <div class="container" style="max-width: 800px;">
+        <div class="section-head reveal">
+          <h2>Book a <span class="text-gradient">Table</span></h2>
+          <p>Reserve your spot for an unforgettable dining experience.</p>
+        </div>
+
+        <div class="glass reveal delay-100" style="padding: 40px; border-radius: 24px;">
+          <form class="contact-form" action="#" onsubmit="alert('Table Reserved Successfully!'); return false;">
+            <div class="form-group">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-input" placeholder="John Doe" required>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label class="form-label">Date</label>
+                <input type="date" class="form-input" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Time</label>
+                <input type="time" class="form-input" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Number of Guests</label>
+              <select class="form-input">
+                <option>2 People</option>
+                <option>3 People</option>
+                <option>4 People</option>
+                <option>5+ People</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Special Requests (Optional)</label>
+              <textarea class="form-textarea" rows="4" placeholder="Allergies, birthday celebration, etc."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="brand">
+        <span style="font-weight: 700; font-size: 1.2rem; color: var(--secondary);">7 Star</span>
+      </div>
+      <div class="copyright text-muted">
+        &copy; 2024 7 Star Restaurant. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
